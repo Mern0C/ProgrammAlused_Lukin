@@ -99,7 +99,7 @@ while True:
             print("Täisarve: ", summa)
         except ValueError:
              print("palun sisesta arv")
-    elif valik == '6': #!!!!!!!!!!!
+    elif valik == '6':
         #3.15
         for rida in range(1, 10):
             for veerg in range(0, 10):
@@ -111,7 +111,57 @@ while True:
         S = float(input("Panka pandi: "))
         N = int(input("Kui palju aastat? :"))
         if S>0 and N>0:
-            summa= !!!!!!!
+            summa= S*(1.03)
+    elif valik == '8':
+        #Ül 6
+        pos_kogus=0
+        neg_kogus=0
+        null_kogus=0
+        while True:
+            try:
+                N= int(input("sisesta arv N > 0: "))
+                if N > 0: break
+            except ValueError:
+                print("palun sisesta arv")
+                continue
+        for i in range(N):
+            while True:
+                try:
+                    arv=float(input(f"{i + 1}. arv: "))
+                    break
+                except ValueError:
+                    print("palun sisesta arv")
+            if arv < 0:
+                print("Negatiivne arv")
+                neg_kogus += 1
+            elif arv > 0:
+                print("Positiivne arv")
+                pos_kogus += 1
+            else:
+                print("Null")
+                null_kogus += 1
+        print(f"""
+        Negatiivsete arvude kogus: {neg_kogus}
+        Positiivsete arvude kogus: {pos_kogus}
+        Nullide kogus: {null_kogus}""")
+    elif valik == '9':
+        while True:
+            try:
+                A = int(input("Sisesta arv A:"))
+                B = int(input("Sisesta arv B:"))
+                K = int(input("Sisesta arv K:"))
+                break
+            except ValueError:
+                print("palun sisesta arv")
+            if A>B:
+                print(A=B, B=A)
+                A,B=B,A
+            elif K==0:
+                print("0 ei sobib")
+        print(f"Arvud vahemikus [{A}, {B}] mis on {K}-ga jaguvad:")
+        for i in range (A, B + 1):
+            if 1 % K == 0:
+                print(i)
 
     elif valik.lower() == 'q':
         break
