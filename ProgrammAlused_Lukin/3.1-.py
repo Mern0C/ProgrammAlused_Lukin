@@ -44,8 +44,8 @@
 
 
 while True:
-    print("Vali Ülesande 1,2,3,4,5,6,7,8,9,10")
-    valik=input("Sisesta Ülesande numberi (1-10) voi 'q' valjumiseks:")
+    print("Vali Ülesande 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15")
+    valik=input("Sisesta Ülesande numberi (1-15) voi 'q' valjumiseks:")
     if valik == '1':
     #Ülesande 3.1
         i = 0 #loendur
@@ -104,14 +104,23 @@ while True:
         for rida in range(1, 10):
             for veerg in range(0, 10):
                 print(veerg, end=" ")
-            print() 
+            print() #ise
     elif valik == '7':
         #Ül 3.9
-        summa=0
-        S = float(input("Panka pandi: "))
-        N = int(input("Kui palju aastat? :"))
-        if S>0 and N>0:
-            summa= S*(1.03)
+        while True:
+            try:
+                summa=0
+                S = float(input("Panka pandi: "))
+                N = int(input("Kui palju aastat? :"))
+                if S>0 and N>0: 
+                    summa= S*(1.03)**N
+                    print(f"{N} aasta pärast on summa {round(summa, 2)} eurot")
+                    break
+                else:
+                    print("Vastus ei sobib, palun sisesta teie rahad ja aastat")
+            except ValueError:
+                print("palun sisesta arv")
+                continue #ise
     elif valik == '8':
         #Ül 6
         pos_kogus=0
@@ -145,6 +154,7 @@ while True:
         Positiivsete arvude kogus: {pos_kogus}
         Nullide kogus: {null_kogus}""")
     elif valik == '9':
+        #ül 7
         while True:
             try:
                 A = int(input("Sisesta arv A:"))
@@ -162,6 +172,19 @@ while True:
         for i in range (A, B + 1):
             if 1 % K == 0:
                 print(i)
+    elif valik == '10': #ise
+     #3.21
+        kokku=""
+        for i in range(10):
+            try:
+                arv=int(input(f"{i + 1}. arv: "))
+                if arv<0:
+                    arv=arv*-1
+                kokku+=f"{arv}, "
+            except ValueError:
+                print("palun sisesta arv")
+        print("arvud olid", kokku)
+
 
     elif valik.lower() == 'q':
         break
