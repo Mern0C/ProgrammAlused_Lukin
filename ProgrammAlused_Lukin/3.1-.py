@@ -172,7 +172,7 @@ while True:
         for i in range (A, B + 1):
             if 1 % K == 0:
                 print(i)
-    elif valik == '10': #ise
+    elif valik == '10':
      #3.21
         kokku=""
         for i in range(10):
@@ -183,7 +183,7 @@ while True:
                 kokku+=f"{arv}, "
             except ValueError:
                 print("palun sisesta arv")
-        print("arvud olid", kokku)
+        print("arvud olid", kokku) #ise
 
 
     elif valik.lower() == 'q':
