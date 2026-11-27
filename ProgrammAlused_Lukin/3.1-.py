@@ -104,7 +104,7 @@ while True:
         for rida in range(1, 10):
             for veerg in range(0, 10):
                 print(veerg, end=" ")
-            print() #ise
+            print() #iseseisev töö
     elif valik == '7':
         #Ül 3.9
         while True:
@@ -120,7 +120,7 @@ while True:
                     print("Vastus ei sobib, palun sisesta teie rahad ja aastat")
             except ValueError:
                 print("palun sisesta arv")
-                continue #ise
+                continue #iseseisev töö
     elif valik == '8':
         #Ül 6
         pos_kogus=0
@@ -183,8 +183,31 @@ while True:
                 kokku+=f"{arv}, "
             except ValueError:
                 print("palun sisesta arv")
-        print("arvud olid", kokku) #ise
-
+        print("arvud olid", kokku) #iseseisev töö
+    elif valik == '11':
+        #Ül 3.24
+        summa=0
+        while True:
+            try:
+                N= int(input("sisesta kui palju õpilased on: "))
+                if N > 0: break
+            except ValueError:
+                print("palun sisesta arv N>0")
+                continue
+        for i in range(N):
+            while True:
+                try:
+                    arv=float(input(f"{i + 1}. õpilane pikkus  on: "))
+                    if arv<55 or arv>250:
+                        print("pikkus ei sobib")
+                    else:
+                        print("pikkus sobib")
+                        break
+                except ValueError:
+                    print("palun sisesta arv")
+            summa+=arv
+        keskmine = summa/N
+        print("keskmine pikkus on: ", keskmine) #iseseisev töö
 
     elif valik.lower() == 'q':
         break
