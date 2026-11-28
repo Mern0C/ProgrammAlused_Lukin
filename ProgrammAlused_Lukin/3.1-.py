@@ -208,7 +208,12 @@ while True:
             summa+=arv
         keskmine = summa/N
         print("keskmine pikkus on: ", keskmine) #iseseisev töö
-
+    elif valik == '12':
+        #Ül 3.18
+        for arv in range(20,51,1):
+            if arv % 5 != 0:
+                if arv % 3 == 0:
+                    print(arv) #iseseisev töö
     elif valik.lower() == 'q':
         break
     else:
