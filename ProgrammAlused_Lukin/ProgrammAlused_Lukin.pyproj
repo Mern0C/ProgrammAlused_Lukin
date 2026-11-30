@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>ec4c9bf4-c1f9-4464-afbe-0661b3189995</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>3.1-.py</StartupFile>
+    <StartupFile>Töö_3_3.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -29,6 +29,7 @@
     <Compile Include="too_1.1.py" />
     <Compile Include="teema-2.0 .py" />
     <Compile Include="Töö_2.5.py" />
+    <Compile Include="Töö_3_3.py" />
     <Compile Include="Ül-2.1.py" />
     <Compile Include="Ül1.3.py" />
   </ItemGroup>
