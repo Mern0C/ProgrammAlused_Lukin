@@ -2,4 +2,7 @@
   <Project Path="ProgrammAlused_Lukin/ProgrammAlused_Lukin.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="ec4c9bf4-c1f9-4464-afbe-0661b3189995">
     <Build Project="false" />
   </Project>
+  <Project Path="Töö_4_1.py/Töö_4_1.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="045fad1e-f537-48a9-a1c1-1bce3d776f3d">
+    <Build Project="false" />
+  </Project>
 </Solution>
