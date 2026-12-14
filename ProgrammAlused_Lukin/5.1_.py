@@ -37,7 +37,7 @@ from Minu_Oma_Module import *
 
 while True:
     print("Vali Ülesande 1,2,3,4,5") #endale ülesande valimine
-    valik=input("Sisesta Ülesande numberi (1-5) voi 'q' valjumiseks:")
+    valik=input("Sisesta Ülesande numberi (1-5) voi '0' valjumiseks:")
     if valik == '1':
         #2. Ruut
         print(" ")
@@ -63,10 +63,16 @@ while True:
         print(" ")
         raadius = float(input("Sisesta ringi raadiuse: "))
         ümbermõõdu, pindala = circle(raadius)
-        print(f"ringi ümbermõõdu on {ümbermõõdu}")
-        print(f"ringi pindala on {pindala}") #EI OLE VALMIS!
-
-    elif valik.lower() == 'q': #q=quit
+        print(f"ringi ümbermõõdu on {round(ümbermõõdu, 2)}")
+        print(f"ringi pindala on {round(pindala, 2)}") 
+    if valik == '5':
+        #7. Tervitus
+        print(" ")
+        nimi = str(input("Sisesta oma nimi: "))
+        keel = str(input("Valige keel (et/en/ru): "))
+        tervitus = greet(nimi, keel)
+        print(tervitus)
+    elif valik.lower() == '0': #0=quit
         break
     else:
         print("Viga: Palun sisesta 1-5 või q")

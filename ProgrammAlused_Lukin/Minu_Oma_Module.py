@@ -76,6 +76,11 @@ def square() -> float:
     return ümbermõõdu, pindal, diagonaal
 
 def season(n: int) -> str:
+    """
+    funktsioon season
+    võtab ühe argumendi – kuu numbri (1 kuni 12).
+    Funktsioon tagastab aastaaja: talv, kevad, suvi või sügis.
+    """
     if n == 12 or n == 1 or  n == 2:
         p = "Hooaeg - talv"
     elif n == 3 or n == 4 or n == 5:
@@ -89,11 +94,37 @@ def season(n: int) -> str:
     return p
 
 def bank(a, years) -> float:
+    """
+    funktsioon bank
+    võtab argumendid a ja years ja tagastab lõppsumma 10%-ga.
+    """
     for i in range(years):
         a *= 1.10
     return a
 
 def circle(r: float) -> float:
+    """
+    funktsioon circle
+    võtab ühe argumendi – ringi raadiuse – ja tagastab kaks väärtust: ringi ümbermõõdu ja pindala
+    """
     ümbermõõdu = 2 * pi * r
     pindala = pi * r**2
-    return r
+    return ümbermõõdu, pindala
+
+
+def greet(nimi: str, keel: str = "et") -> str:
+    """
+    funktsioon greet
+    võtab 2 argumenti: nime ja keele. 
+    Keelel on vaikeväärtus "et" 
+    kirjutab tervitus
+    """
+    if keel == "et":
+        k = f"Tere, {nimi}!"
+    elif keel == "en":
+        k = f"Hello, {nimi}!"
+    elif keel == "ru":
+        k = f"Привет, {nimi}!"
+    else:
+        k = "See ei sobib, aga keelel vaikeväärtus on et"
+    return k
