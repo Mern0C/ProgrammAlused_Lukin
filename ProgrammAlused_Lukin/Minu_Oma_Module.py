@@ -1,3 +1,5 @@
+from math import *
+
 def tervita(nimi: str):
     """
     Funktsioon tervitab kasutajat nime järgi
@@ -61,3 +63,37 @@ def faktorial_rekurssioon(n: int) -> int:
     if n == 0:
         return 1
     return n * faktorial_rekurssioon(n-1)
+
+def square() -> float:
+    """
+    funktsioon square, mis võtab ühe argumendi – ruudu külje pikkuse.
+    Funktsioon tagastab kolm väärtust: ruudu ümbermõõdu, pindala ja diagonaali.
+    """
+    külje = float(input("Sisesta ruudu külje pikkuse: "))
+    ümbermõõdu = külje**2
+    pindal = külje**2
+    diagonaal = külje * sqrt(2)
+    return ümbermõõdu, pindal, diagonaal
+
+def season(n: int) -> str:
+    if n == 12 or n == 1 or  n == 2:
+        p = "Hooaeg - talv"
+    elif n == 3 or n == 4 or n == 5:
+        p = "Hooaeg - kevad"
+    elif n == 6 or n == 7 or n == 8:
+        p ="Hooaeg - suvi "
+    elif n == 9 or n == 10 or n == 11:
+        p="Hooaeg - sügis"
+    else:
+        p="See vastus ei sobib"
+    return p
+
+def bank(a, years) -> float:
+    for i in range(years):
+        a *= 1.10
+    return a
+
+def circle(r: float) -> float:
+    ümbermõõdu = 2 * pi * r
+    pindala = pi * r**2
+    return r
